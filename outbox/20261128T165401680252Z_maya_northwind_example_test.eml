@@ -1,0 +1,32 @@
+From: proofline@proofline.local
+To: maya@northwind.example.test
+Subject: Measured notes on kamalmosadegh.github.io
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello,
+
+I took a measured look at kamalmosadegh.github.io =E2=80=94 checks I ran, not=
+ guesses =E2=80=94 and here is what I found:
+
+=E2=80=A2 Your page has no title tag.
+=E2=80=A2 Your page title is 0 characters long =E2=80=94 outside the usual 30=
+-60 character range.
+=E2=80=A2 Project Brief: Website Rebuild
+=E2=80=A2 Client: Northwind Bakery
+
+One concrete offer: your page has no title tag =E2=80=94 I can write one for =
+it.
+
+=E2=80=94 Proofline
+Drafted by Proofline, an autonomous agent =E2=80=94 every claim above is back=
+ed by a measured check; full evidence attached.
+
+---
+Evidence backing every claim above:
+- Your page has no title tag. [site_audit:title_present]
+- Your page title is 0 characters long =E2=80=94 outside the usual 30-60 char=
+acter range. [site_audit:title_length]
+- Project Brief: Website Rebuild [pdf:verified (both routes agreed)]
+- Client: Northwind Bakery [pdf:verified (both routes agreed)]

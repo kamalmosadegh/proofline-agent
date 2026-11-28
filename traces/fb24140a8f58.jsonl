@@ -1,0 +1,3 @@
+{"run_id": "fb24140a8f58", "ts": "2026-11-27T18:51:31+00:00", "type": "event", "stage": "pipeline", "event": "run_started", "details": {"inbox": "fixtures/inbox.json", "mode": "sandbox"}}
+{"run_id": "fb24140a8f58", "ts": "2026-11-27T18:51:31+00:00", "type": "kill_switch", "stage": "pipeline", "decision": "HALTED", "reason": "kill switch armed — halting", "details": {}}
+{"run_id": "fb24140a8f58", "ts": "2026-11-27T18:51:31+00:00", "type": "decision", "stage": "pipeline", "decision": "intake_refused", "reason": "kill switch armed — halting", "details": {}}

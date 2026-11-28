@@ -1,0 +1,13 @@
+{
+  "run_id": "fb24140a8f58",
+  "started_at": "2026-11-27T18:51:31+00:00",
+  "finished_at": "2026-11-27T18:51:31+00:00",
+  "emails_seen": 0,
+  "opportunities": 0,
+  "rejected": 0,
+  "killed": true,
+  "errors": [
+    "intake refused: kill switch armed \u2014 halting"
+  ],
+  "leads": []
+}

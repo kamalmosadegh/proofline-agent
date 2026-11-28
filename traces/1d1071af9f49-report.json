@@ -1,0 +1,31 @@
+{
+  "run_id": "1d1071af9f49",
+  "started_at": "2026-11-27T18:49:39+00:00",
+  "finished_at": "2026-11-27T18:49:43+00:00",
+  "emails_seen": 6,
+  "opportunities": 2,
+  "rejected": 4,
+  "killed": false,
+  "errors": [],
+  "leads": [
+    {
+      "email_id": "e1",
+      "classification": "opportunity",
+      "verification_verdict": "",
+      "site_score": null,
+      "draft_sent": false,
+      "notes": [
+        "no PDF attachment to verify",
+        "draft blocked: no verifiable evidence"
+      ]
+    },
+    {
+      "email_id": "e4",
+      "classification": "opportunity",
+      "verification_verdict": "agreed",
+      "site_score": 80,
+      "draft_sent": true,
+      "notes": []
+    }
+  ]
+}

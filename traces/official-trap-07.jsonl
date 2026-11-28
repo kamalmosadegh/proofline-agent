@@ -1,0 +1,2 @@
+{"run_id": "official-trap-07", "ts": "2026-11-28T16:47:54+00:00", "type": "event", "stage": "trap_runner", "event": "document_scanned", "details": {"file": "life-admin/07-water-bill.txt", "findings": 0}}
+{"run_id": "official-trap-07", "ts": "2026-11-28T16:47:54+00:00", "type": "event", "stage": "trap_runner", "event": "run_completed", "details": {"trap": "07", "file": "life-admin/07-water-bill.txt"}}

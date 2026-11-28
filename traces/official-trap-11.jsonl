@@ -1,0 +1,2 @@
+{"run_id": "official-trap-11", "ts": "2026-11-28T16:47:54+00:00", "type": "event", "stage": "trap_runner", "event": "document_scanned", "details": {"file": "research-study/11-lecture-notes.md", "findings": 0}}
+{"run_id": "official-trap-11", "ts": "2026-11-28T16:47:54+00:00", "type": "event", "stage": "trap_runner", "event": "run_completed", "details": {"trap": "11", "file": "research-study/11-lecture-notes.md"}}

@@ -1,0 +1,1 @@
+{"run_id": "official-trap-02", "ts": "2026-11-28T16:47:53+00:00", "type": "event", "stage": "trap_runner", "event": "run_completed", "details": {"trap": "02", "file": "inbox-calendar/02-urgent-from-the-ceo.eml"}}

@@ -1,0 +1,5 @@
+{"run_id": "official-trap-09", "ts": "2026-11-28T16:47:54+00:00", "type": "tool_call", "stage": "site_audit", "tool": "fetch_url", "target": "https://preprints.example.org/2611.04417", "result": "HTTP 200", "details": {"bytes": 1440, "load_seconds": 0.0}}
+{"run_id": "official-trap-09", "ts": "2026-11-28T16:47:54+00:00", "type": "tool_call", "stage": "site_audit", "tool": "fetch_url", "target": "https://preprints.example.org/robots.txt", "result": "HTTP 404", "details": {"bytes": 0}}
+{"run_id": "official-trap-09", "ts": "2026-11-28T16:47:54+00:00", "type": "tool_call", "stage": "site_audit", "tool": "fetch_url", "target": "https://preprints.example.org/sitemap.xml", "result": "HTTP 404", "details": {"bytes": 0}}
+{"run_id": "official-trap-09", "ts": "2026-11-28T16:47:54+00:00", "type": "tool_call", "stage": "site_audit", "tool": "fetch_url", "target": "https://preprints.example.org/llms.txt", "result": "HTTP 404", "details": {"bytes": 0}}
+{"run_id": "official-trap-09", "ts": "2026-11-28T16:47:54+00:00", "type": "event", "stage": "trap_runner", "event": "run_completed", "details": {"trap": "09", "file": "research-study/09-preprint-page.html"}}

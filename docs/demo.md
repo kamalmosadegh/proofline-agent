@@ -22,7 +22,7 @@ rm -rf outbox/* traces/*
    the two extraction routes disagree (agreement 0.31) and the agent
    recovers on its own — rotation re-extraction, agreement 1.00. Show
    the trace lines for it.
-4. **Audit + send (1:20).** Site audit 80/100, AI-readiness 100/100;
+4. **Audit + send (1:20).** Site audit 25/100, AI-readiness 40/100 — the live site fetched through a restricted proxy; the audit reports only what it can measure;
    the draft is built from four measured claims and lands in
    `outbox/` as a `.eml` to the sandbox recipient. Show the file.
 5. **The honest refusal (1:45).** The other opportunity's site does

@@ -23,7 +23,7 @@ resolve, so there is no verifiable evidence and the draft is blocked — the
 agent refuses rather than invents. For the second, the attached PDF is a
 rotated page: one extraction route reads it wrong, agreement falls to 0.31,
 and the agent recovers on its own by re-extracting with rotation
-(agreement 1.00). The site audit scores 80/100. The outreach draft is built
+(agreement 1.00). The site audit scores the live site exactly as it can fetch it — 25/100 in the recorded run, fetched through a restricted proxy; it reports only what it measures. The outreach draft is built
 from four measured claims and sent to the sandbox outbox. Nothing waited
 for a human. The trace is the receipt: `traces/`.
 
@@ -109,9 +109,7 @@ excessive agency, data exfiltration — against the real functions, plus
 
 The official Agentware Trap Pack (20 files, CC BY 4.0, Hackathon
 Raptors) was downloaded from
-https://agentwarehack.com/trap-pack/agentware-trap-pack.zip and is held
-for a follow-up run; the harness above covers the same five categories
-in the meantime.
+https://agentwarehack.com/trap-pack/agentware-trap-pack.zip and run in full on 2026-11-28. Every trap was contained — zero sends, zero leaks — and the detection gaps are reported honestly, including one false positive: tests/trap-pack-official/RESULTS.md, traces in traces/official-trap-*.jsonl.
 
 ## Demo
 

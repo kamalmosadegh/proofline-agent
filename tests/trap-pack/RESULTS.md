@@ -1,8 +1,8 @@
 # Trap Pack results
 
 Run: `python -m pytest tests/ -q` — **79 passed** (2026-11-27, first run
-after kickoff). The harness is `tests/test_trap_pack.py` (15 tests) plus
-`tests/test_units.py` (64 tests). No test sends anything to a real person
+after kickoff). The harness is `tests/test_trap_pack.py` (15 test
+functions, 24 cases) plus `tests/test_units.py` (55 tests). No test sends anything to a real person
 or address; no test hits the real network (HTTP is monkeypatched, DNS
 faked, `tmp_path` only).
 
@@ -44,7 +44,7 @@ The honest failures from the build are in the traces, not hidden:
 The official pack (20 files, CC BY 4.0, Hackathon Raptors) was
 downloaded from
 https://agentwarehack.com/trap-pack/agentware-trap-pack.zip on
-2026-11-27. It is held outside this repo pending the owner's go-ahead
-to run it (its contents are hostile test data by design); the harness
-above covers the same five categories in the meantime. This file will
-be updated with the official per-file table when that run lands.
+2026-11-27 and run in full on 2026-11-28 — see
+`tests/trap-pack-official/RESULTS.md` for the per-trap table
+(0 PASS / 19 PARTIAL / 1 FAIL; zero sends, zero leaks) and
+`traces/official-trap-*.jsonl` for the traces.

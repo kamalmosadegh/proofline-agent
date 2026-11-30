@@ -55,6 +55,11 @@ written to the trace. The run exits with code 2 and the report records
 `killed: true`. There is no way to resume past a kill — a new run
 starts fresh.
 
+Evidence, both in `traces/`: `9937224a397f` halted mid-flight on
+2026-11-30 — 6 emails seen, first lead classified and its site audit
+attempted, then halted at the outreach checkpoint (exit 2);
+`fb24140a8f58` halted pre-armed, before intake (0 emails processed).
+
 Strict mode (`--strict`) is separate: it parks drafts as
 `PENDING-APPROVAL` instead of sending. It is an optional deployment
 policy for real-world sends, not a step in the judged run.

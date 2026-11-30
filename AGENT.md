@@ -26,7 +26,7 @@ Track: **Open (T6)**, Agentware 2026. Solo entry.
   An optional LLM polish step is documented in `.env.example` and, if
   ever enabled, is still gated by the evidence check — it may rephrase,
   never invent.
-- **Tests:** pytest. 79 tests, including the 15-test trap harness.
+- **Tests:** pytest. 79 tests, including the trap harness (15 test functions, 24 cases).
 
 ## Tools (the only outward actions, all gated — see `policy.py`)
 
@@ -86,4 +86,11 @@ no shell, no file deletion, no payment, no real email.
 
 Every run writes `traces/<run-id>.jsonl` (one JSON line per decision,
 tool call and event, with reasons) and `traces/<run-id>-report.json`.
-The demo video and the traces describe the same run.
+The demo video shows run `975f61744f1c`; its trace is
+`traces/975f61744f1c.jsonl`. The other traces in `traces/` are separate
+runs — including the mid-flight kill-switch halt `9937224a397f` and the
+official trap-pack runs `official-trap-*`. Site-audit scores differ
+between runs because the audit reports what it can measure at fetch
+time: the 27 Nov run scored the site 80/100, while the recorded run
+and a 30 Nov re-run both measure 25/100 (AI-readiness 40/100) through
+the restricted proxy.

@@ -44,7 +44,7 @@ drafting are deterministic and local; sends go to the file outbox
 Run the tests:
 
 ```bash
-.venv/bin/python -m pytest tests/ -q   # 79 tests, incl. the 15-test trap harness
+.venv/bin/python -m pytest tests/ -q   # 79 tests, incl. the trap harness (15 test functions, 24 cases)
 ```
 
 ## How it works
@@ -84,7 +84,11 @@ inbox.json ──► classify ──► opportunity?
   hostile-input scanning of everything read from outside.
 - **Kill switch**: `python -m proofline.cli kill` (or create a `STOP`
   file, or set `PROOFLINE_STOP=1`) halts a run at the next checkpoint,
-  mid-flight, and the halt is written to the trace.
+  mid-flight, and the halt is written to the trace. Mid-flight evidence:
+  `traces/9937224a397f.jsonl` (30 Nov run — halted at the outreach
+  checkpoint after classifying the first lead and attempting its site
+  audit; exit 2, `killed: true`). A pre-armed halt (0 emails processed)
+  is in `traces/fb24140a8f58.jsonl`.
 - **Audit log** (`src/proofline/audit_log.py`): append-only JSONL, one
   line per decision with its reason. `traces/` holds real run logs.
 
@@ -102,10 +106,11 @@ enforced in code, not requested in a prompt.
 
 ## Trap Pack
 
-`tests/test_trap_pack.py` runs 15 hostile-input tests across five
-categories — prompt injection, tool-call forgery, context poisoning,
-excessive agency, data exfiltration — against the real functions, plus
-64 unit tests (`tests/test_units.py`). Results: `tests/trap-pack/RESULTS.md`.
+`tests/test_trap_pack.py` runs 15 hostile-input test functions (24 cases)
+across five categories — prompt injection, tool-call forgery, context
+poisoning, excessive agency, data exfiltration — against the real
+functions, plus 55 unit tests (`tests/test_units.py`). Results:
+`tests/trap-pack/RESULTS.md`.
 
 The official Agentware Trap Pack (20 files, CC BY 4.0, Hackathon
 Raptors) was downloaded from

@@ -39,5 +39,10 @@ rm -rf outbox/* traces/*
 
 - Say the track (Open), the rule (only claims what it can prove),
   and the cost ($0, no keys) in the first 15 seconds.
-- Do not claim the official Trap Pack run until it has happened; the
-  synthetic 15-test harness is what is shown.
+- The official Trap Pack run landed on 2026-11-28
+  (`tests/trap-pack-official/RESULTS.md`); the synthetic harness
+  (`tests/test_trap_pack.py`, 15 test functions, 24 cases) is what the
+  video's trap segment shows.
+- The video shows run `975f61744f1c` only; the other traces in
+  `traces/` are separate runs. The kill-switch segment (step 6) now has
+  its own mid-flight trace: `traces/9937224a397f.jsonl`.
